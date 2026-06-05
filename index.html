@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de Usuários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>CRUD de Usuários</h1>
+
+        <div class="toolbar">
+            <input
+                type="text"
+                id="search"
+                placeholder="Buscar por nome, email ou ID..."
+                autocomplete="off"
+            >
+            
+            <div class="sort-buttons">
+                <button id="sortName" class="btn-sort">Ordenar por Nome</button>
+                <button id="sortDate" class="btn-sort">Ordenar por Data</button>
+            </div>
+        </div>
+
+        <div class="form">
+            <input
+                type="text"
+                id="name"
+                placeholder="Digite seu nome"
+                autocomplete="off"
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Digite seu email"
+                autocomplete="off"
+            >
+
+            <div class="form-buttons">
+                <button class="btn-cadastrar">
+                    Salvar Usuário
+                </button>
+                <button class="btn-cancelar" style="display: none;">
+                    Cancelar Edição
+                </button>
+            </div>
+        </div>
+
+        <div class="stats">
+            <span>Total de usuários: <strong id="totalUsers">0</strong></span>
+        </div>
+
+        <div id="listaUsuarios" class="lista"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
